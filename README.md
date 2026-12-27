@@ -141,7 +141,7 @@ The `BANKING77` dataset is licensed separately under **CC-BY-4.0**.
 
 ## Author
 
-**Ahmed Essam Elsayed Elnabrawy**  
+**Ahmed Essam Elnabrawy**  
 AI Engineer | Machine Learning Engineer & Data Scientist  
 - **Portfolio:** [ahmed-portfolio-two-beta.vercel.app](https://ahmed-portfolio-two-beta.vercel.app/)
 - **GitHub:** [github.com/ahmedelnbrawee](https://github.com/ahmedelnbrawee)
