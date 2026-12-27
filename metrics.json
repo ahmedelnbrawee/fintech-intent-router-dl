@@ -1,0 +1,55 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "dataset": "legacy-datasets/banking77",
+  "num_labels": 77,
+  "splits": {
+    "train": 8502,
+    "val": 1501,
+    "test": 3080
+  },
+  "baseline_tfidf_lr": {
+    "val_accuracy": 0.8627581612258495,
+    "val_macro_f1": 0.8547257699063705,
+    "test_accuracy": 0.8506493506493507,
+    "test_macro_f1": 0.8490805814802658,
+    "test_weighted_f1": 0.849080581480266
+  },
+  "distilbert_finetuned": {
+    "test_accuracy": 0.8983766233766234,
+    "test_macro_f1": 0.8935738004505042,
+    "test_weighted_f1": 0.8935738004505045,
+    "test_top3_accuracy": 0.9737012987012987
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.4,
+      "coverage": 0.9286,
+      "selective_accuracy": 0.936,
+      "escalated_share": 0.0714
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.8666,
+      "selective_accuracy": 0.9535,
+      "escalated_share": 0.1334
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.7656,
+      "selective_accuracy": 0.9754,
+      "escalated_share": 0.2344
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.5734,
+      "selective_accuracy": 0.9909,
+      "escalated_share": 0.4266
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.2896,
+      "selective_accuracy": 0.9978,
+      "escalated_share": 0.7104
+    }
+  ]
+}

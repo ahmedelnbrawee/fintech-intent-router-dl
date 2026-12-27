@@ -1,0 +1,24 @@
+# Large model checkpoints & weights (upload to Hugging Face Hub instead)
+fintech_intent_router/
+fintech_intent_router_best/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Python cache & virtual envs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter & Colab artifacts
+.ipynb_checkpoints/
+
+# Secrets & OS files
+.env
+.DS_Store
+Thumbs.db
