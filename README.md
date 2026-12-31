@@ -121,7 +121,7 @@ fintech-intent-router-dl/
 
 ### 2. Run the Streamlit Demo Locally
 ```bash
-git clone [https://github.com/ahmedelnbrawee/fintech-intent-router-dl.git](https://github.com/ahmedelnbrawee/fintech-intent-router-dl.git)
+git clone https://github.com/ahmedelnbrawee/fintech-intent-router-dl.git
 cd fintech-intent-router-dl
 pip install -r requirements.txt
 
